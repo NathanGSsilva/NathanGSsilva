@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <b>`プ ロ グ ラ マ`</b>
+  <b>`ネ イ サ ン`</b>
   <samp>
       <br>
       Hi there! I'm <b>Nathan</b>
